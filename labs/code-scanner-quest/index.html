@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f172a">
+  <title>Code Scanner Quest - Static Analysis Lab</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/code-scanner-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Static Analysis Lab</p>
+        <h1>Code Scanner Quest</h1>
+        <p class="lede">Review suspicious snippets, identify risky patterns, unlock analyst badges, and learn secure code review without running unknown code.</p>
+      </div>
+      <div class="scanner-visual" aria-hidden="true">
+        <div class="code-window">
+          <div class="window-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <pre><code><span class="line green">function login(userInput) {</span>
+<span class="line amber">  const token = "demo_secret";</span>
+<span class="line red">  return eval(userInput);</span>
+<span class="line blue">}</span></code></pre>
+          <div class="scan-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hud">
+      <div><span>Score</span><strong id="score">0</strong></div>
+      <div><span>Lives</span><strong id="lives">3</strong></div>
+      <div><span>Mission</span><strong><span id="mission-number">1</span>/<span id="mission-total">10</span></strong></div>
+      <div><span>Rank</span><strong id="rank">Reviewer</strong></div>
+    </section>
+
+    <section class="game-layout">
+      <article class="mission-card">
+        <div class="mission-meta">
+          <span id="mission-type" class="pill">Code Review</span>
+          <span id="mission-level" class="level">Beginner</span>
+        </div>
+        <h2 id="mission-title">Loading mission...</h2>
+        <p id="mission-brief" class="brief"></p>
+        <pre class="snippet"><code id="snippet"></code></pre>
+        <div id="choices" class="choices"></div>
+        <div class="actions">
+          <button id="hint-button" class="ghost" type="button">Show Hint</button>
+          <button id="next-button" class="primary" type="button" disabled>Next Mission</button>
+        </div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+      </article>
+
+      <aside class="intel-card">
+        <h2>Analyst Intel</h2>
+        <div class="intel-list">
+          <section>
+            <h3>Static Analysis</h3>
+            <p>Inspect code, strings, configs, and rules without executing them.</p>
+          </section>
+          <section>
+            <h3>Secrets</h3>
+            <p>API keys, tokens, and passwords should never be committed to source code.</p>
+          </section>
+          <section>
+            <h3>Dangerous Sinks</h3>
+            <p>Functions like eval, shell execution, and unsafe deserialization deserve careful review.</p>
+          </section>
+          <section>
+            <h3>Confirm Impact</h3>
+            <p>A scanner finding is a clue. Read context before calling it a vulnerability.</p>
+          </section>
+        </div>
+      </aside>
+    </section>
+
+    <section class="badge-section">
+      <h2>Badges</h2>
+      <div id="badges" class="badges"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

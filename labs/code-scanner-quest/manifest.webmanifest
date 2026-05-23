@@ -1,0 +1,17 @@
+{
+  "name": "Code Scanner Quest",
+  "short_name": "ScannerQuest",
+  "description": "A simple interactive static analysis game for cybersecurity students.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b16",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "assets/code-scanner-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

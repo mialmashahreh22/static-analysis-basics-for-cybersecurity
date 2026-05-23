@@ -1,0 +1,15 @@
+rules:
+  - id: no-eval-js
+    message: Avoid eval because it can execute untrusted code.
+    severity: ERROR
+    languages:
+      - javascript
+      - typescript
+    pattern: eval(...)
+    metadata:
+      category: security
+      technology:
+        - javascript
+      owasp:
+        - "A03: Injection"
+
