@@ -8,10 +8,6 @@
   <img src="https://img.shields.io/badge/Level-Beginner_to_Advanced-22C55E?style=for-the-badge" alt="Beginner to Advanced">
 </p>
 
-<p align="center">
-  A colorful, practical guide to static analysis for cybersecurity students: secure code review, risky patterns, Semgrep, YARA, secret scanning, safe practice snippets, and an interactive browser lab.
-</p>
-
 ---
 
 ## Quick View
@@ -455,4 +451,3 @@ This project is designed to be practical: read the guide, scan the snippets, pla
 ```text
 What can this code do, and what could go wrong?
 ```
-
